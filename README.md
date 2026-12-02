@@ -2,18 +2,10 @@
 
 A local web application for tracking Politeknik Mukah industrial training placements.
 
-## ChatGPT preview
 
 The preview and the Bob project share the same student and lecturer interface. The preview starts with fictional placements and a sample reporting form that a lecturer can review. Preview changes, including uploads, stay in that browser. Use test files in the preview. The Bob server starts with its own locally stored records and files, so edits made in the preview do not transfer automatically.
 
 Run `node build-preview.mjs` to regenerate the preview files in `dist`. Open them through a static web server. To create a standalone demo file, run `node build-preview.mjs Demo.html` and open `Demo.html` in a modern browser.
-
-## Open in IBM Bob
-
-1. In IBM Bob, choose **File → Open Folder** and select the extracted `IndustrialTrainingPMU` folder.
-2. Open the integrated terminal. With Node.js 20 or newer on your PATH, run `npm start` or `node server.mjs`. There are no packages to install.
-3. Open [http://127.0.0.1:3080](http://127.0.0.1:3080) in your browser. Choose **Try as student** or **Try as lecturer**. Sign out before switching roles.
-
 ## Workflows
 
 - **Student** — Select any week from the timeline to record activities at the firm and add an optional reflection. Use the Lapor Diri and Final Submissions milestones to jump to the required files. Upload PDFs or DOCX files up to 10 MB each. Check feedback and upload a corrected version when requested.
