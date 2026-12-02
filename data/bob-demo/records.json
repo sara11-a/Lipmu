@@ -1,0 +1,87 @@
+{
+  "demo": true,
+  "users": [
+    {
+      "id": "8709dcc0-6d14-46f8-9560-8a92aad8d610",
+      "role": "lecturer",
+      "name": "Penyelaras LI",
+      "username": "lecturer",
+      "password": "5cad9eb7ed066f6dbf503ea8cee2b3e2:460e0422712b852a9b42cbebab1aa48f1cd72dbf2674151bb7d1b553d2b671a30b9b36caaa43c34e1dbcf349c0fa6682e04a716cad923d10b53a6d25e10e1baf"
+    },
+    {
+      "id": "817b3359-2cb3-48ae-b637-8218dfa29fa5",
+      "role": "student",
+      "name": "Aina Maisarah",
+      "username": "demo001",
+      "matric": "DEMO001",
+      "programme": "Diploma Teknologi Maklumat",
+      "firm": "Borneo Digital Solutions",
+      "supervisor": "Nur Aisyah",
+      "start": "2026-09-07",
+      "end": "2027-01-24",
+      "weeks": 20,
+      "password": "acf04047c19a9e270005afe8ada63369:7daadf2015fef95a7ae9587446baf4d61182b67edf0fc65fef2664d2162e28cc795615d9b258a14248849047b31ee104d552cf6d9de9f92d9759dcaa75682549",
+      "logs": {
+        "1": {
+          "activity": "Attended induction and learned how the support team routes service requests.",
+          "reflection": "Reviewed workplace procedures with my supervisor.",
+          "updatedAt": "2026-09-11T00:00:00.000Z"
+        },
+        "2": {
+          "activity": "Recorded equipment in the inventory and updated asset labels.",
+          "reflection": "Learned how to check records against the physical inventory.",
+          "updatedAt": "2026-09-18T00:00:00.000Z"
+        },
+        "3": {
+          "activity": "Helped prepare workstations for new staff and documented the setup steps.",
+          "reflection": "Practised checking the setup against the team checklist.",
+          "updatedAt": "2026-09-25T00:00:00.000Z"
+        },
+        "4": {
+          "activity": "Assisted with service desk requests and updated the troubleshooting guide.",
+          "reflection": "Will review recurring requests with my supervisor next week.",
+          "updatedAt": "2026-10-02T00:00:00.000Z"
+        }
+      },
+      "docs": {}
+    },
+    {
+      "id": "6200b64a-94ba-417c-9811-93c63d18385e",
+      "role": "student",
+      "name": "Daniel Anak Jelian",
+      "username": "demo002",
+      "matric": "DEMO002",
+      "programme": "Diploma Kejuruteraan Elektrik",
+      "firm": "Rimba Electrical Services",
+      "supervisor": "Jonathan Liew",
+      "start": "2026-09-07",
+      "end": "2027-01-24",
+      "weeks": 20,
+      "password": "27cb0194673f0cdfa6216ad2f1377b17:72aee1d50d68a049a613b33fe714be0791d127e109a0f7196baa8f9e57c874096c332f2c639caa2b9b9e313b91d2e75c54ea12f36a1845802e81c9ebfd89f42a",
+      "logs": {
+        "1": {
+          "activity": "Attended site induction and shadowed the maintenance team.",
+          "reflection": "",
+          "updatedAt": "2026-09-11T08:00:00.000Z"
+        }
+      },
+      "docs": {}
+    },
+    {
+      "id": "c87e7fce-8576-4fa3-ab49-6804f3ab0ac3",
+      "role": "student",
+      "name": "Siti Nur Iman",
+      "username": "demo003",
+      "matric": "DEMO003",
+      "programme": "Diploma Teknologi Maklumat",
+      "firm": "Mukah Creative Studio",
+      "supervisor": "Amira Hassan",
+      "start": "2026-10-05",
+      "end": "2027-02-21",
+      "weeks": 20,
+      "password": "602be0311857ae571a62226a5cc5c351:a0a776a5fe2102eb702494ed066fd66cc720159632f7e338222eb8c8dc1b8b8bb3dc7a044d4e1e867287cc9194b7b88388d2e52d5f65f129e9bf982efd78dab3",
+      "logs": {},
+      "docs": {}
+    }
+  ]
+}
